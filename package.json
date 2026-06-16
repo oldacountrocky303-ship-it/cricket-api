@@ -1,0 +1,11 @@
+{
+  "name": "cricket-api",
+  "version": "1.0.0",
+  "description": "Cricket API by Rocky Chowdhury",
+  "scripts": {
+    "start": "node api/scores.js"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
